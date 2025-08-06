@@ -1,0 +1,14 @@
+/home/ajay/Desktop/csharp_learning/Test/bin/Debug/net8.0/Test
+/home/ajay/Desktop/csharp_learning/Test/bin/Debug/net8.0/Test.deps.json
+/home/ajay/Desktop/csharp_learning/Test/bin/Debug/net8.0/Test.runtimeconfig.json
+/home/ajay/Desktop/csharp_learning/Test/bin/Debug/net8.0/Test.dll
+/home/ajay/Desktop/csharp_learning/Test/bin/Debug/net8.0/Test.pdb
+/home/ajay/Desktop/csharp_learning/Test/obj/Debug/net8.0/Test.GeneratedMSBuildEditorConfig.editorconfig
+/home/ajay/Desktop/csharp_learning/Test/obj/Debug/net8.0/Test.AssemblyInfoInputs.cache
+/home/ajay/Desktop/csharp_learning/Test/obj/Debug/net8.0/Test.AssemblyInfo.cs
+/home/ajay/Desktop/csharp_learning/Test/obj/Debug/net8.0/Test.csproj.CoreCompileInputs.cache
+/home/ajay/Desktop/csharp_learning/Test/obj/Debug/net8.0/Test.dll
+/home/ajay/Desktop/csharp_learning/Test/obj/Debug/net8.0/refint/Test.dll
+/home/ajay/Desktop/csharp_learning/Test/obj/Debug/net8.0/Test.pdb
+/home/ajay/Desktop/csharp_learning/Test/obj/Debug/net8.0/Test.genruntimeconfig.cache
+/home/ajay/Desktop/csharp_learning/Test/obj/Debug/net8.0/ref/Test.dll
